@@ -1,0 +1,29 @@
+# Soal PDF asli (disimpan lokal, tidak di-push ke repo kode)
+UAS Project Pemrograman Web Semester Ganjil 26-27.pdf
+
+# Laravel & Dependencies
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/storage/*.key
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+
+# Database SQLite lokal (migrasi & seeder merekonstruksi DB)
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
