@@ -7,7 +7,7 @@ Aplikasi web full-stack berbasis **Laravel 13 (RESTful API + Sanctum)** dan **Fr
 
 ## Anggota Kelompok
 
-| No | NIM | Nama Lengkap | Kelas | Peran & Kontribusi |
+| No | NIM | Nama Lengkap | Kelas | Peran & Kontribusi Utama |
 | :-: | :--- | :--- | :-: | :--- |
 | 1 | `202410370110479` | Rohit Hoka Wara | D | Perancangan ERD, Arsitektur REST API Laravel, Autentikasi Sanctum & Otorisasi Policy |
 | 2 | `202410370110470` | Muhammad Reffly Revaliano | D | Database Migration, Model Eloquent, Seeder, Validasi FormRequest & Pengujian API |
@@ -41,8 +41,8 @@ Aplikasi web full-stack berbasis **Laravel 13 (RESTful API + Sanctum)** dan **Fr
 
 ### 1. Clone & Instal Dependensi
 ```bash
-git clone <URL_REPOSITORY_GITHUB_ANDA>
-cd "UAS Project"
+git clone https://github.com/reflyrevaliano/AgriLog-UAP-WEB-D.git
+cd AgriLog-UAP-WEB-D
 
 composer install
 npm install
