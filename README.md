@@ -1,20 +1,17 @@
 # AgriLog — Sistem Manajemen Lahan & Jurnal Budidaya Pertanian
 
-**Project UAS Pemrograman Web (Semester Ganjil 2026/2027 — Kelas C/D/E)**  
+**Project UAS Pemrograman Web (Semester Ganjil 2026/2027 — Kelas D)**  
 Aplikasi web full-stack berbasis **Laravel 13 (RESTful API + Sanctum)** dan **Frontend API Client asinkron (Fetch API + Vite + Tailwind CSS)** untuk membantu pengelola lahan mencatat blok tanam, memantau aktivitas budidaya (tanam, siram, pemupukan, pengendalian hama, panen), melacak biaya serta hasil panen, dan menampilkan prakiraan cuaca lapangan melalui **Open-Meteo API** lengkap dengan fallback offline.
 
 ---
 
-## Anggota Kelompok (3–5 Orang)
-
-> **Catatan:** Lengkapi NIM, Nama, dan peran masing-masing anggota sebelum pengumpulan di Google Form.
+## Anggota Kelompok
 
 | No | NIM | Nama Lengkap | Kelas | Peran & Kontribusi Utama |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | *(Isi NIM)* | Revaliano | C/D/E | Perancangan ERD, Arsitektur REST API Laravel & Autentikasi Sanctum |
-| 2 | *(Isi NIM)* | *(Nama Anggota 2)* | C/D/E | Migration, Model Eloquent, Seeder & Validasi FormRequest |
-| 3 | *(Isi NIM)* | *(Nama Anggota 3)* | C/D/E | Frontend Fetch API Client, UI Responsif & State Management |
-| 4 | *(Isi NIM)* | *(Nama Anggota 4 — opsional)* | C/D/E | Integrasi Open-Meteo API, Fallback, Pengujian & Dokumentasi |
+| 1 | `202410370110479` | Rohit Hoka Wara | D | Perancangan ERD, Arsitektur REST API Laravel, Autentikasi Sanctum & Otorisasi Policy |
+| 2 | `202303349010479` | Maliki Bahtera | D | Database Migration, Model Eloquent, Seeder, Validasi FormRequest & Pengujian API |
+| 3 | `2024028379110479` | Muhammad Fatih Abdillah | D | Frontend Fetch API Client, UI Responsif, State Management, Integrasi Open-Meteo & Dokumentasi |
 
 ---
 
