@@ -7,11 +7,11 @@ Aplikasi web full-stack berbasis **Laravel 13 (RESTful API + Sanctum)** dan **Fr
 
 ## Anggota Kelompok
 
-| No | NIM | Nama Lengkap | Kelas | Peran & Kontribusi Utama |
+| No | NIM | Nama Lengkap | Kelas | Peran & Kontribusi |
 | :-: | :--- | :--- | :-: | :--- |
 | 1 | `202410370110479` | Rohit Hoka Wara | D | Perancangan ERD, Arsitektur REST API Laravel, Autentikasi Sanctum & Otorisasi Policy |
-| 2 | `202303349010479` | Maliki Bahtera | D | Database Migration, Model Eloquent, Seeder, Validasi FormRequest & Pengujian API |
-| 3 | `2024028379110479` | Muhammad Fatih Abdillah | D | Frontend Fetch API Client, UI Responsif, State Management, Integrasi Open-Meteo & Dokumentasi |
+| 2 | `202410370110470` | Muhammad Reffly Revaliano | D | Database Migration, Model Eloquent, Seeder, Validasi FormRequest & Pengujian API |
+| 3 | `202410370110492` | Muhammad Fatih Abdillah | D | Frontend Fetch API Client, UI Responsif, State Management, Integrasi Open-Meteo & Dokumentasi |
 
 ---
 
